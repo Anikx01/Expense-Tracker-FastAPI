@@ -1,7 +1,19 @@
+# Environment variables & secrets
 .env
-__pycache__/
-*.pyc
-*.db
-.pytest_cache/
+
+# Virtual environments
 venv/
 .venv/
+env/
+
+# Python cache & test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local database files
+*.db
+*.sqlite3
+
+# Editor settings
+.vscode/
